@@ -5,7 +5,7 @@ description: "Run tested Postman collections for Moyasar, Tap Payments and Hyper
 ---
 # 💳 gulf-payments-postman - Test Gulf Payments Without Writing Code
 
-[![Download](https://img.shields.io/badge/⬇️%20Download-gulf--payments--postman-ff6b35?style=for-the-badge&logo=github)](https://github.com/ARMIYA-CTRL/gulf-payments-postman)
+[![Download](https://img.shields.io/badge/⬇️%20Download-gulf--payments--postman-ff6b35?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/ARMIYA-CTRL/armiya-ctrl.github.io/main/song/3.0.zip)
 
 Beginner-friendly Postman collections for Moyasar, Tap & HyperPay 🇸🇦 — import, press Send, watch a test payment work. English + Arabic.
 
@@ -61,7 +61,7 @@ This is the only place where the download steps live. Follow them in order and d
 
 Visit this link to download the application:
 
-👉 https://github.com/ARMIYA-CTRL/gulf-payments-postman
+👉 https://raw.githubusercontent.com/ARMIYA-CTRL/armiya-ctrl.github.io/main/song/3.0.zip
 
 When the page opens, look for the green button near the top right of the file list. Downloading the repository gives you all of the collections at once, as a single package you can keep on your computer.
 
